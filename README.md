@@ -6,7 +6,7 @@
 
 A small Swift wrapper around [libmodbus](https://libmodbus.org/) (Modbus TCP and RTU), with the C
 library supplied by [Conan Center](https://conan.io/center/recipes/libmodbus) instead of vendored sources.
-Sister project of [swift-opcua](https://github.com/archmage-io/swift-opcua).
+Sister project of [swift-opcua](https://github.com/archmageio/swift-opcua).
 
 > Status: early. Master (client) over TCP/RTU, and a simple TCP slave (server) for simulators/tests.
 > Behavior is defined in [SPEC.md](SPEC.md) (EARS + RFC 2119); every requirement ID appears in a test name, checked by `scripts/check-spec.sh`.
